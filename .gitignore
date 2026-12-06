@@ -1,0 +1,13 @@
+# Binaries are attached to GitHub Releases, never committed
+*.apk
+*.aab
+*.apks
+# Never commit signing material or secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+local.properties
+.env
+.env.*
