@@ -11,9 +11,9 @@ It contains no app source code, signing keys or private configuration.
 
 | App | Status | Latest release | Details |
 |---|---|---|---|
-| UnitWise | In Development | — | [apps/unitwise.md](apps/unitwise.md) |
+| UnitWise | Completed — release verification pending | — | [apps/unitwise.md](apps/unitwise.md) |
 | BillBuddy | Completed — release verification pending | — | [apps/billbuddy.md](apps/billbuddy.md) |
-| PaperLens | In Development | — | [apps/paperlens.md](apps/paperlens.md) |
+| PaperLens | Completed — release verification pending | — | [apps/paperlens.md](apps/paperlens.md) |
 | StashMap | In Development | — | [apps/stashmap.md](apps/stashmap.md) |
 
 A release is published only after its APK has been checked: release-signed, correct package ID,
