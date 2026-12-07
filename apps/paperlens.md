@@ -4,7 +4,7 @@ Offline PDF scanner and document toolkit for scanning, organising, managing and 
 
 | | |
 |---|---|
-| Status | In Development |
+| Status | Completed — release verification pending |
 | Package ID | To be confirmed from the APK |
 | App page | https://apps.samtechbuilds.com/apps/paperlens/ |
 | Tag format | `paperlens-v<version>` |

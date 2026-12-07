@@ -4,7 +4,7 @@ Unit-price comparison, shopping lists and budget tracking.
 
 | | |
 |---|---|
-| Status | In Development |
+| Status | Completed — release verification pending |
 | Package ID | com.samtechbuilds.unitwise (to be confirmed from the APK) |
 | App page | https://apps.samtechbuilds.com/apps/unitwise/ |
 | Tag format | `unitwise-v<version>` |
